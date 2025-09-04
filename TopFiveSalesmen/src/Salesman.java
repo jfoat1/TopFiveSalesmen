@@ -10,5 +10,4 @@ public class Salesman {
 		this.revenue = revenue; 
 	}
 	
-	
 }
