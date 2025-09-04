@@ -82,4 +82,5 @@ public class TopFiveSalesmenScript {
 		}
 		System.out.println("The top five salesmen are, in order: " + topFive[0].name + ", " + topFive[1].name + ", " + topFive[2].name + ", " + topFive[3].name + ", and " + topFive[4].name + ".");
 	}
+	
 }
