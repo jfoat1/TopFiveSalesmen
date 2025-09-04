@@ -1,4 +1,3 @@
-
 public class TopFiveSalesmenScript {
 
 	public static void main(String[] args) {
