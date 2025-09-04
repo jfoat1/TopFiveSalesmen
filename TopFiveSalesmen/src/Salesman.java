@@ -8,7 +8,7 @@ public class Salesman {
 	{
 		this.name = name;
 		this.revenue = revenue; 
-		
 	}
+	
 	
 }

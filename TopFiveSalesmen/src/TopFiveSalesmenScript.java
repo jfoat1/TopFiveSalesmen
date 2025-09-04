@@ -6,7 +6,6 @@ public class TopFiveSalesmenScript {
 	}
 	
 	
-	
 	public static void TopFive()
 	{
 		Salesman[] allSalesmen = new Salesman[20];
